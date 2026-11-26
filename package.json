@@ -1,7 +1,7 @@
 {
-  "name": "cumple-pancha",
+  "name": "cumple-seba",
   "version": "1.0.0",
-  "description": "Pagina de cumpleanos para Pancha",
+  "description": "Pagina de cumpleanos para Seba",
   "private": true,
   "scripts": {
     "dev": "npx serve -l 5800 .",

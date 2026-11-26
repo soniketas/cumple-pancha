@@ -31,9 +31,11 @@ function buildPhoto(el, i) {
   };
 }
 
+const EMPTY_JOURNEY_Z = -STEP; // fallback spacing so intro->outro still works with zero photos
+
 const staticEls = Array.from(document.querySelectorAll('.photo'));
 let photos = staticEls.map(buildPhoto);
-let lastZ = Math.min(...photos.map((p) => p.z));
+let lastZ = photos.length ? Math.min(...photos.map((p) => p.z)) : EMPTY_JOURNEY_Z;
 let maxDepth = Math.abs(lastZ) + STEP;
 
 let targetDepth = 0;
@@ -201,7 +203,7 @@ function renderGuestbook(docs) {
   });
 
   photos = [...staticEls.map(buildPhoto), ...dynamicPhotos];
-  lastZ = Math.min(...photos.map((p) => p.z));
+  lastZ = photos.length ? Math.min(...photos.map((p) => p.z)) : EMPTY_JOURNEY_Z;
   maxDepth = Math.abs(lastZ) + STEP;
 }
 

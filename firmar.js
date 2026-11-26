@@ -24,7 +24,7 @@ const translations = {
     back: "← volver",
     eyebrowIntro: "[ libro de visitas ]",
     h1Line1: "Dejale algo",
-    h1Line2: "a Pancha",
+    h1Line2: "a Seba",
     sub: "Una foto, un mensajito, lo que quieras.",
     addPhoto: "+ Agregar foto",
     nameLabel: "Tu nombre",
@@ -44,7 +44,7 @@ const translations = {
     back: "← back",
     eyebrowIntro: "[ guestbook ]",
     h1Line1: "Leave something",
-    h1Line2: "for Pancha",
+    h1Line2: "for Seba",
     sub: "A photo, a little note, whatever you like.",
     addPhoto: "+ Add photo",
     nameLabel: "Your name",
@@ -62,7 +62,7 @@ const translations = {
   },
 };
 
-const LANG_KEY = "cumple-pancha-lang";
+const LANG_KEY = "cumple-seba-lang";
 let currentLang = localStorage.getItem(LANG_KEY) || "es";
 
 function t(key) {
